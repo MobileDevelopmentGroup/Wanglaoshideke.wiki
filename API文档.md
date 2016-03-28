@@ -25,6 +25,19 @@
 |   status  |   string  |   状态，0成功，失败是其他  |
 |   msg  |  string   |  提示信息   |
 
+## 获取用户
+#### 请求：/m/userinfo    **GET**
+|  字段   |  类型   |  备注   |
+| --- | --- | --- | 
+|   token  |   string  |   用户登陆后获得的token  |
+#### 返回JSON
+|  字段   |  类型   |  备注   |
+| --- | --- | --- | 
+|   username  |   string  |   用户名  |
+|   phone  |  string   |  手机号   |
+|   gender  |  int   |  性别，1为男，0为女   |
+|   avatar  |  string   |  用户头像url   |
+
 
 ## 获取当前预约
 #### 请求：/m/current_reserve **GET**
@@ -78,4 +91,3 @@
 | --- | --- | --- | 
 |   name  |  string   |  停车场名称   |
 |   parks  |  string   |  可预约的车位,多个车位用逗号分隔   |
-
