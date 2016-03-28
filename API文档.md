@@ -1,8 +1,4 @@
----
-title: API
-tags: 移动应用开发
-grammar_cjkRuby: true
----
+
 ## 登录
 #### 请求：/m/login    **POST**
 |  字段   |  类型   |  备注   |
