@@ -26,7 +26,7 @@
 |   msg  |  string   |  提示信息   |
 
 ## 获取用户
-#### 请求：/m/userinfo    **GET**
+#### 请求：/m/personInfo/userInfo   **GET**
 |  字段   |  类型   |  备注   |
 | --- | --- | --- | 
 |   token  |   string  |   用户登陆后获得的token  |
@@ -91,3 +91,21 @@
 | --- | --- | --- | 
 |   name  |  string   |  停车场名称   |
 |   parks  |  string   |  可预约的车位,多个车位用逗号分隔   |
+
+## 取消订单
+#### 请求：/m/current_reserve/cancle  **GET**
+|  字段   |  类型   |  备注   |
+| --- | --- | --- | 
+|   id  |  string   |  预约id   |
+#### 返回JSON
+|  字段   |  类型   |  备注   |
+| --- | --- | --- | 
+|   status  |   string  |   状态，0成功，失败是其他  |
+|   msg  |  string   |  提示信息   |
+## 订单延期
+#### 请求：/m/current_reserve/delay    **GET**
+|  字段   |  类型   |  备注   |
+| --- | --- | --- | 
+|   id  |  string   |  预约id   |
+|   time  |  long   |  新的结束时间   |
+|   fee  |  int   |  新增的费用   |
