@@ -97,6 +97,7 @@
 |  字段   |  类型   |  备注   |
 | --- | --- | --- | 
 |   id  |  string   |  预约id   |
+|   token  |  string   |  用户token   |
 #### 返回JSON
 |  字段   |  类型   |  备注   |
 | --- | --- | --- | 
@@ -109,3 +110,4 @@
 |   id  |  string   |  预约id   |
 |   time  |  long   |  新的结束时间   |
 |   fee  |  int   |  新增的费用   |
+|   token  |  string   |  用户token   |
