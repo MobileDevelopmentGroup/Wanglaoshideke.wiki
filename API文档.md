@@ -93,7 +93,7 @@
 |   parks  |  string   |  可预约的车位,多个车位用逗号分隔   |
 
 ## 取消订单
-#### 请求：/m/current_reserve/cancle  **GET**
+#### 请求：/m/current_reserve/cancel  **GET**
 |  字段   |  类型   |  备注   |
 | --- | --- | --- | 
 |   id  |  string   |  预约id   |
