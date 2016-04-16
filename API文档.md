@@ -111,3 +111,13 @@
 |   time  |  long   |  新的结束时间   |
 |   fee  |  int   |  新增的费用   |
 |   token  |  string   |  用户token   |
+
+## 订单是否有效
+#### 请求：/m/reserve_avaliable    **GET**
+|  字段   |  类型   |  备注   |
+| --- | --- | --- | 
+|   id  |  string   |  预约id   |
+
+#### 返回string
+"1" 有效
+"0" 无效
